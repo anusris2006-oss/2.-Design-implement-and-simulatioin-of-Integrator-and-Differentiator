@@ -3,6 +3,7 @@
 To design , implement and simulate  an integrator and differentiator circuits
 
 **APPARATUS  and SOFTWARE REQUIRED:**
+
 S.No	Name of the Apparatus	Range	Quantity
 1.	Signal Generator	3 MHz	1
 2.	DSO	30 MHz	1
@@ -13,7 +14,7 @@ S.No	Name of the Apparatus	Range	Quantity
 7.	Capacitors	0.1µF,0.01µF	1
 8.	Connecting wires and probes	As required	
 9.  LT SPICE software
-
+ 
 **THEORY:**
 
 **INTEGRATOR**
