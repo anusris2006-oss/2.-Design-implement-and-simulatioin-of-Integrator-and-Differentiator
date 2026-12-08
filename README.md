@@ -76,9 +76,12 @@ We get, CF = (1.59*103*10-7) / 15.9*103
   
  <img width="1599" height="672" alt="image" src="https://github.com/user-attachments/assets/3f652302-864e-4353-80b9-424a19f24d4a" />
 
-**MODEL CALCULATION:**
+**GRAPH:**
+<img width="1080" height="1297" alt="image" src="https://github.com/user-attachments/assets/b0087c48-59eb-484c-be54-d21eee223b16" />
+
 
 **DIFFERENTIATOR:**
+
   **CIRCUIT DIAGRAM**
   
 <img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/bc66627e-08b9-4fee-83b6-6d8dfbbbe024" />
@@ -91,6 +94,9 @@ We get, CF = (1.59*103*10-7) / 15.9*103
   
 <img width="1599" height="745" alt="image" src="https://github.com/user-attachments/assets/4bf92d17-c251-47f0-962b-93648250af86" />
 
+**GRAPH:**
+
+<img width="1080" height="1374" alt="image" src="https://github.com/user-attachments/assets/340fcd6a-38e1-4624-b54f-9e354a30a943" />
  
 
 **LT-SPICE Tool:PROCEDURE:**
