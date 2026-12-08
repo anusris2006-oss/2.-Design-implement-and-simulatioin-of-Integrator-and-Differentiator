@@ -62,25 +62,34 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
  
 **INTEGRATOR:**
+
   **CIRCUIT DIAGRAM**
 
+<img width="1314" height="856" alt="image" src="https://github.com/user-attachments/assets/cc52d1de-f39f-4915-8455-ba1c7e16791f" />
 
   **MODEL GRAPH:**
 
+<img width="1600" height="1272" alt="image" src="https://github.com/user-attachments/assets/f09afc47-ca78-42ae-938f-576fd717c32e" />
+<img width="1509" height="1080" alt="image" src="https://github.com/user-attachments/assets/e30f186a-9aeb-4018-b451-549bfeed048f" />
 
   **TABULATION:**
- 
+  
+ <img width="1599" height="672" alt="image" src="https://github.com/user-attachments/assets/3f652302-864e-4353-80b9-424a19f24d4a" />
 
 **MODEL CALCULATION:**
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
-
+  
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/bc66627e-08b9-4fee-83b6-6d8dfbbbe024" />
 
   **MODEL GRAPH:**
 
+<img width="1039" height="1599" alt="image" src="https://github.com/user-attachments/assets/42cd5197-e114-48f1-88e8-79658fb5dd00" />
 
   **TABULATION:**
+  
+<img width="1599" height="745" alt="image" src="https://github.com/user-attachments/assets/4bf92d17-c251-47f0-962b-93648250af86" />
 
  
 
@@ -96,6 +105,13 @@ We get, CF = (1.59*103*10-7) / 15.9*103
   **LT SPICE**
   **CIRCUIT and Waveform**
   
+ <img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/6d93a8da-45a9-4188-83ae-39f599e9cf6a" />
+
+ <img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/a5fd8e25-7e05-4866-979d-59461c71b718" />
+
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/d69d547f-35fa-4470-a1c1-38df199372a2" />
+
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/4ea8960e-cfcb-4e9b-9b94-ad50d6d2feb5" />
 
 **RESULT:**
 Thus the Integrator and Differentiator are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
